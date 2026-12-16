@@ -1,7 +1,7 @@
 {
-  "guncelleme": "2026-12-15 00:19 UTC",
+  "guncelleme": "2026-12-16 01:51 UTC",
   "bist": {
-    "anlik": 10776.0,
+    "anlik": 10888.3,
     "degisim": 0.0,
     "kaynak": "yfinance / Yahoo Finance"
   },
@@ -9,16 +9,16 @@
     {
       "ad": "Sanayi",
       "sembol": "XUSIN.IS",
-      "getiri_1y": -11.54,
-      "gunluk_degisim": -2.16,
-      "son_fiyat": 12703.0
+      "getiri_1y": -10.44,
+      "gunluk_degisim": 1.24,
+      "son_fiyat": 12860.3
     },
     {
       "ad": "Bankacılık",
       "sembol": "XBANK.IS",
-      "getiri_1y": -15.53,
-      "gunluk_degisim": 0.41,
-      "son_fiyat": 14084.6
+      "getiri_1y": -15.94,
+      "gunluk_degisim": -0.48,
+      "son_fiyat": 14016.9
     }
   ],
   "fiyatlar": {
@@ -44,7 +44,7 @@
       "2023": 28.5041,
       "2024": 34.5281,
       "2025": 42.2485,
-      "2026": 51.2392
+      "2026": 51.2765
     },
     "altin_tarihsel": {
       "2005": 21.12,
@@ -68,7 +68,7 @@
       "2023": 1820.25,
       "2024": 2970.87,
       "2025": 5656.69,
-      "2026": 6069.93
+      "2026": 6113.59
     },
     "gumus_tarihsel": {
       "2005": 0.351,
@@ -92,11 +92,11 @@
       "2023": 21.2846,
       "2024": 34.9026,
       "2025": 73.7899,
-      "2026": 69.1899
+      "2026": 70.0233
     },
-    "usd_anlik": 51.2392,
-    "altin_anlik": 6069.93,
-    "gumus_anlik": 69.1899
+    "usd_anlik": 51.2765,
+    "altin_anlik": 6113.59,
+    "gumus_anlik": 70.0233
   },
   "enflasyon": {
     "tarihsel": {
@@ -147,7 +147,7 @@
     ]
   },
   "usd_try": {
-    "anlik": 51.2392,
+    "anlik": 51.2765,
     "tarihsel": {
       "2005": 1.3538,
       "2006": 1.4476,
@@ -170,35 +170,35 @@
       "2023": 28.5041,
       "2024": 34.5281,
       "2025": 42.2485,
-      "2026": 51.2392
+      "2026": 51.2765
     },
     "lineer_regresyon": {
-      "slope": 1.8223,
-      "intercept": -3662.305,
-      "r2": 0.6351,
+      "slope": 1.8227,
+      "intercept": -3663.1948,
+      "r2": 0.635,
       "p_value": 0.0,
-      "t_stat": 5.9002
+      "t_stat": 5.8988
     },
     "log_lineer_regresyon": {
       "slope": 0.1833,
-      "intercept": -367.9709,
+      "intercept": -367.9883,
       "r2": 0.9032,
       "p_value": 0.0,
-      "t_stat": 13.6577
+      "t_stat": 13.6568
     },
-    "ort_yillik_artis": 20.53,
+    "ort_yillik_artis": 20.54,
     "gelecek_tahmin": [
       {
         "yil": 2027,
-        "tahmin": 35.81
+        "tahmin": 35.19
       },
       {
         "yil": 2028,
-        "tahmin": 43.01
+        "tahmin": 42.27
       },
       {
         "yil": 2029,
-        "tahmin": 51.67
+        "tahmin": 50.77
       }
     ]
   },
