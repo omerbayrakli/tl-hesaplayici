@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01 14:25 UTC",
+  "guncelleme": "2027-01-02 12:56 UTC",
   "bist": {
     "anlik": 11762.4,
     "degisim": 2.13,
@@ -45,7 +45,7 @@
       "2024": 34.5281,
       "2025": 42.2485,
       "2026": 50.3392,
-      "2027": 51.8364
+      "2027": 51.7888
     },
     "altin_tarihsel": {
       "2005": 21.12,
@@ -95,7 +95,7 @@
       "2025": 73.7899,
       "2026": 79.7144
     },
-    "usd_anlik": 51.8364,
+    "usd_anlik": 51.7888,
     "altin_anlik": null,
     "gumus_anlik": null
   },
@@ -148,7 +148,7 @@
     ]
   },
   "usd_try": {
-    "anlik": 51.8364,
+    "anlik": 51.7888,
     "tarihsel": {
       "2005": 1.3538,
       "2006": 1.4476,
@@ -172,35 +172,35 @@
       "2024": 34.5281,
       "2025": 42.2485,
       "2026": 50.3392,
-      "2027": 51.8364
+      "2027": 51.7888
     },
     "lineer_regresyon": {
-      "slope": 2.0346,
-      "intercept": -4089.3629,
-      "r2": 0.6765,
+      "slope": 2.034,
+      "intercept": -4088.3219,
+      "r2": 0.6766,
       "p_value": 0.0,
-      "t_stat": 6.6268
+      "t_stat": 6.6278
     },
     "log_lineer_regresyon": {
       "slope": 0.1865,
-      "intercept": -374.2756,
+      "intercept": -374.2555,
       "r2": 0.9154,
       "p_value": 0.0,
-      "t_stat": 15.0699
+      "t_stat": 15.0702
     },
-    "ort_yillik_artis": 19.64,
+    "ort_yillik_artis": 19.63,
     "gelecek_tahmin": [
       {
         "yil": 2028,
-        "tahmin": 51.75
+        "tahmin": 52.8
       },
       {
         "yil": 2029,
-        "tahmin": 62.36
+        "tahmin": 63.62
       },
       {
         "yil": 2030,
-        "tahmin": 75.14
+        "tahmin": 76.67
       }
     ]
   },
